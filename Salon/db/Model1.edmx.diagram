@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5cec349e46834d88a525fea2cc5db352" Name="Diagram1" ZoomLevel="72">
+        <EntityTypeShape EntityType="SalonKrasotyModel.Appointments" Width="1.5" PointX="7.5" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.AppointmentStatuses" Width="1.5" PointX="5.25" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.Clients" Width="1.5" PointX="5.25" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.PaymentMethods" Width="1.5" PointX="7.5" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.Payments" Width="1.5" PointX="9.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.Positions" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.Roles" Width="1.5" PointX="0.75" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.ServiceCategories" Width="1.5" PointX="3" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.Services" Width="1.5" PointX="5.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.Users" Width="1.5" PointX="3" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SalonKrasotyModel.WorkSchedules" Width="1.5" PointX="5.25" PointY="13.125" IsExpanded="true" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Appointme__Clien__59FA5E80" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Appointme__Servi__5BE2A6F2" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Appointme__Statu__5CD6CB2B" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Appointme__UserI__5AEE82B9" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Payments__Appoin__619B8048" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Clients__UserID__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Payments__Paymen__628FA481" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Users__PositionI__4AB81AF0" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Users__RoleID__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__Services__Catego__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="SalonKrasotyModel.FK__WorkSched__UserI__66603565" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

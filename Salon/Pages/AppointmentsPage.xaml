@@ -1,0 +1,57 @@
+﻿<Page x:Class="Salon.Pages.AppointmentsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Записи" Background="{StaticResource BackgroundGradient}">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="📅 Записи клиентов" 
+                   FontSize="24" FontWeight="Bold" 
+                   Foreground="{StaticResource PrimaryBrush}"
+                   Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,15" HorizontalAlignment="Left">
+            <Button Content="➕ Новая запись" Click="AddAppointment_Click" 
+                    Style="{StaticResource ModernButton}" Width="120"/>
+            <Button Content="🔄 Обновить" Click="Refresh_Click" 
+                    Style="{StaticResource OutlineButton}" Width="100" Margin="10,0,0,0"/>
+
+            <Border Width="1" Background="#E0E0E0" Margin="15,5"/>
+
+            <TextBox x:Name="txtSearch" Width="250" Height="35" Margin="20,0,0,0"
+                     TextChanged="Search_TextChanged"/>
+
+            <ComboBox x:Name="cmbStatus" Width="150" Height="35" Margin="10,0,0,0"
+                      SelectionChanged="Status_SelectionChanged"/>
+        </StackPanel>
+
+        <DataGrid Grid.Row="2" Name="dgAppointments" 
+                  IsReadOnly="True" SelectionMode="Single"
+                  AutoGenerateColumns="False"
+                  AlternatingRowBackground="#F8F9FA"
+                  Background="White"
+                  BorderBrush="#E0E0E0"
+                  BorderThickness="1"
+                  RowHeight="35">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Клиент" Binding="{Binding ClientName}" Width="150"/>
+                <DataGridTextColumn Header="Мастер" Binding="{Binding MasterName}" Width="120"/>
+                <DataGridTextColumn Header="Услуга" Binding="{Binding ServiceName}" Width="180"/>
+                <DataGridTextColumn Header="Дата" Binding="{Binding Date, StringFormat='dd.MM.yyyy'}" Width="100"/>
+                <DataGridTextColumn Header="Время" Binding="{Binding StartTime}" Width="80"/>
+                <DataGridTextColumn Header="Статус" Binding="{Binding StatusName}" Width="100"/>
+                <DataGridTextColumn Header="Цена">
+                    <DataGridTextColumn.Binding>
+                        <Binding Path="Price" StringFormat="{}{0:N0} руб."/>
+                    </DataGridTextColumn.Binding>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Примечание" Binding="{Binding Notes}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Page>
